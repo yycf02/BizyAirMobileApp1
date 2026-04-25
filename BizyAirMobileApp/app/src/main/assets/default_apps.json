@@ -1,0 +1,87 @@
+[
+  {
+    "app_id": "51150",
+    "web_app_id": "52233",
+    "name": "GPT-Image-2 图生图",
+    "source": "default",
+    "api_example_input_values": {
+      "7:LoadImage.image": "https://bizyair-prod.oss-cn-shanghai.aliyuncs.com/inputs/20260422/xZ3T4pA0BBK1WBs7zUm4RQoLiK70juc4.jpg",
+      "6:BizyAir_GPT_IMAGE_2_I2I_API.prompt": "使用这张肖像，创建一个图表优先的个人色彩分析。通过视觉对比展示哪些服装颜色适合对象。保持文本最少并避免段落。\n",
+      "6:BizyAir_GPT_IMAGE_2_I2I_API.aspect_ratio": "1:1"
+    }
+  },
+  {
+    "app_id": "51169",
+    "web_app_id": "52252",
+    "name": "GPT-Image-2 图生图双图",
+    "source": "default",
+    "api_example_input_values": {
+      "19:BizyAir_GPT_IMAGE_2_I2I_API.prompt": "参照【图像1】的海报形式，让马斯克拿着【图像2】的手机，做一个华为nove2的海报",
+      "19:BizyAir_GPT_IMAGE_2_I2I_API.aspect_ratio": "1:1",
+      "20:LoadImage.image": "https://bizyair-prod.oss-cn-shanghai.aliyuncs.com/inputs/20260422/e6oUW7aHCEUn95EUZddEGqInftiQ54SS.png",
+      "21:LoadImage.image": "https://bizyair-prod.oss-cn-shanghai.aliyuncs.com/inputs/20260422/WfKrb4MO7aqE9R5eEn0HSavhKV6uQEW4.png"
+    }
+  },
+  {
+    "app_id": "42731",
+    "web_app_id": "43870",
+    "name": "Nano banana Pro 单图工作流",
+    "source": "default",
+    "api_example_input_values": {
+      "18:LoadImage.image": "https://bizyair-prod.oss-cn-shanghai.aliyuncs.com/inputs/20260113/e2C1i1j2vZEU2sRUbSzf4qUKlGBWmr6S.png",
+      "21:BizyAir_NanoBananaPro.prompt": "把图中人物服饰换成旗袍",
+      "21:BizyAir_NanoBananaPro.aspect_ratio": "auto",
+      "21:BizyAir_NanoBananaPro.resolution": "2K"
+    }
+  },
+  {
+    "app_id": "42729",
+    "web_app_id": "43868",
+    "name": "Nano banana Pro 双图工作流",
+    "source": "default",
+    "api_example_input_values": {
+      "18:LoadImage.image": "https://bizyair-prod.oss-cn-shanghai.aliyuncs.com/inputs/20260113/e2C1i1j2vZEU2sRUbSzf4qUKlGBWmr6S.png",
+      "20:LoadImage.image": "https://bizyair-prod.oss-cn-shanghai.aliyuncs.com/inputs/20260113/OBHiiVoIRcjbrAgjIyX3tbwU80tTgc0t.png",
+      "21:BizyAir_NanoBananaPro.prompt": "把图一的人物的上衣换成图2的T-shirt",
+      "21:BizyAir_NanoBananaPro.aspect_ratio": "auto",
+      "21:BizyAir_NanoBananaPro.resolution": "2K"
+    }
+  },
+  {
+    "app_id": "48582",
+    "web_app_id": "49720",
+    "name": "NanoBanana2 单图",
+    "source": "default",
+    "api_example_input_values": {
+      "18:LoadImage.image": "https://bizyair-prod.oss-cn-shanghai.aliyuncs.com/inputs/20260325/Mw7QlQmRHNWpTP9R1d9JCFlCB3GtNUMW.webp",
+      "17:BizyAir_NanoBanana2.prompt": "根据已有的内容补全中国金龙的身体，金龙悬浮在云端，身体下方被浓厚的云包裹，保持已有内容的构图不变",
+      "17:BizyAir_NanoBanana2.aspect_ratio": "auto",
+      "17:BizyAir_NanoBanana2.resolution": "2K",
+      "17:BizyAir_NanoBanana2.mode": "third-party"
+    }
+  },
+  {
+    "app_id": "48587",
+    "web_app_id": "49725",
+    "name": "NanoBanana2 双图",
+    "source": "default",
+    "api_example_input_values": {
+      "18:LoadImage.image": "https://bizyair-prod.oss-cn-shanghai.aliyuncs.com/inputs/20260325/m0oIfRcpjn3AWDiO5TipjZCa4ehTBgcc.webp",
+      "19:LoadImage.image": "https://bizyair-prod.oss-cn-shanghai.aliyuncs.com/inputs/20260325/kYYMFQpBVYUbIF6R84ht7LGbT4MoQYmJ.jpg",
+      "17:BizyAir_NanoBanana2.prompt": "根据已有的内容补全中国金龙的身体，金龙悬浮在云端，身体下方被浓厚的云包裹，保持已有内容的构图不变",
+      "17:BizyAir_NanoBanana2.aspect_ratio": "auto",
+      "17:BizyAir_NanoBanana2.resolution": "2K",
+      "17:BizyAir_NanoBanana2.mode": "third-party"
+    }
+  },
+  {
+    "app_id": "46936",
+    "web_app_id": "48190",
+    "name": "放大专用",
+    "source": "default",
+    "api_example_input_values": {
+      "234:LoadImage.image": "https://bizyair-prod.oss-cn-shanghai.aliyuncs.com/inputs/20260311/KusKD15xLZWtepj9osByyHdCziOAqZQg.png",
+      "229:INTConstant.value": 4096
+    }
+  }
+]
